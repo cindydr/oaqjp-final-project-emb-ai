@@ -1,1 +1,1 @@
-# Repository for final project
+# Emotion Detection - AI-Based Web Application
